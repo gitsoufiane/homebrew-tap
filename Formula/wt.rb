@@ -1,8 +1,8 @@
 class Wt < Formula
   desc "Git worktrees in one command"
   homepage "https://github.com/gitsoufiane/wt-rust"
-  url "https://github.com/gitsoufiane/wt-rust/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "65eeebb15516a16aa18d9dcd7f1ff06d70c593f74b07eb96cb021e4503466c29"
+  url "https://github.com/gitsoufiane/wt-rust/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "5e31948a9b2e469480419bc8729910573f0a53cf75f55f6a41840b18915989d4"
   license "MIT"
   head "https://github.com/gitsoufiane/wt-rust.git", branch: "main"
 
