@@ -1,8 +1,8 @@
 class Owlbar < Formula
   desc "Menu bar status owl for CPU, RAM, disk and GPU that keeps your Mac awake"
   homepage "https://github.com/gitsoufiane/owlbar"
-  url "https://github.com/gitsoufiane/owlbar/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "4e9e61083abaca4eac69d2af0a91a3f5195d8ee02e8918347de6a78f74f4744b"
+  url "https://github.com/gitsoufiane/owlbar/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "23500fc3d8b3a04f317b6fdb517b79c85ebbbde579323d934389194210150cf4"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
