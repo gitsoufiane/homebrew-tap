@@ -1,8 +1,8 @@
 class Owlbar < Formula
   desc "Menu bar status owl for CPU, RAM, disk and GPU that keeps your Mac awake"
   homepage "https://github.com/gitsoufiane/owlbar"
-  url "https://github.com/gitsoufiane/owlbar/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "23500fc3d8b3a04f317b6fdb517b79c85ebbbde579323d934389194210150cf4"
+  url "https://github.com/gitsoufiane/owlbar/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "76984073d2ccd18f172b537f63fca82d57d584e47c3aeb6291ed2a50c13a97ee"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
@@ -38,5 +38,6 @@ class Owlbar < Formula
   test do
     plist = "#{prefix}/Owlbar.app/Contents/Info"
     assert_match version.to_s, shell_output("defaults read #{plist} CFBundleShortVersionString")
+    assert_match version.to_s, shell_output("#{prefix}/Owlbar.app/Contents/MacOS/OwlbarFan version")
   end
 end
