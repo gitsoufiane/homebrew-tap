@@ -18,3 +18,13 @@ brew update && brew upgrade owlbar && owlbar   # upgrade
 ```
 
 Documentation: https://github.com/gitsoufiane/owlbar
+
+## diablo: minimal, ultra-fast Rust YOLO AI agent harness
+
+```sh
+brew install gitsoufiane/tap/diablo        # install latest
+brew update && brew upgrade diablo         # upgrade
+brew install gitsoufiane/tap/diablo@0.6    # install pinned 0.6.x version
+```
+
+Documentation: https://github.com/gitsoufiane/diablo
