@@ -1,28 +1,28 @@
 class Diablo < Formula
   desc "Minimal, ultra-fast, KV-cache-first YOLO AI agent harness in Rust"
   homepage "https://github.com/gitsoufiane/diablo"
-  version "0.6.4"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/gitsoufiane/diablo/releases/download/v0.6.4/diablo-v0.6.4-aarch64-apple-darwin.tar.gz"
-      sha256 "157c76eaa4e6834ed242365b5cda5fb6225b633dd75cb3179476c18a82c1d0b5"
+      url "https://github.com/gitsoufiane/diablo/releases/download/v0.7.0/diablo-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "38e17e9e928ebd1ae18a3268f1b6c350785a3c83e7f5628dc9262311cd53f0d1"
     end
     on_intel do
-      url "https://github.com/gitsoufiane/diablo/releases/download/v0.6.4/diablo-v0.6.4-x86_64-apple-darwin.tar.gz"
-      sha256 "c89fc4331a481b8ec46d60738249e296ea4457b8a7b09049ae013d5d975187ff"
+      url "https://github.com/gitsoufiane/diablo/releases/download/v0.7.0/diablo-v0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4d5a6a6b9606a5b40bdce81d93743d6f9e80a4b7d8c2aa509510fe3878a0a3eb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gitsoufiane/diablo/releases/download/v0.6.4/diablo-v0.6.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5762e83a46024e7e27e8f35ead4bc9d74ad63ce60cf3b03caa7e458c903ae6c7"
+      url "https://github.com/gitsoufiane/diablo/releases/download/v0.7.0/diablo-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fecb4f79ba653eddc7136c8c208b7959a7dbefd283d4d3ad304b355c3170160e"
     end
     on_intel do
-      url "https://github.com/gitsoufiane/diablo/releases/download/v0.6.4/diablo-v0.6.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "05c09ef589414c6aadb6d128d320f1e32da3d9791989335444f7d6148b2d1677"
+      url "https://github.com/gitsoufiane/diablo/releases/download/v0.7.0/diablo-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "be0a1946bf0407f4a611273c0460c713fc798314e9879ac31e2633740caf72f5"
     end
   end
 
